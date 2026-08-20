@@ -21,3 +21,10 @@ The following still need to be manually checked:
 - Naming errors in automatic names such as alternating JXXXX-XX01, JXXXX-XX02 for the same source: need to change all to JXXXX-XX01 or change all to JXXXX-XX02
 - Moving/fixed labelling when there are both moving and fixed targets
 - Slit size
+
+## pyspextool_log_reviewer_standalone ##
+This is a standalone pyspextool log reviewer and does not run as part of pyspextool like batch_for_pyspextool.py does. It has the same functions, but checks through a log that has been created by pyspextool rather than changing the log generation logic.
+
+The log reviewer will generate a proposed log. All proposed changes will be made in the proposed log, the original files are not changed.
+
+> The standalone log checker is made for MacOS to be run in the terminal. Run `run_log_review.py` and select the log file to be checked. An edited log will be generated in `pyspextool_log_reviewer_standalone/proposed_logs`
