@@ -1,4 +1,4 @@
-Composite tools for IRTF/SpeX spectral redutions using pyspextool
+Composite tools for pyspextool IRTF/SpeX spectral redutions
 
 ## batch_for_pyspextool.py ##
 Works by checking on labelling after pulling SIMBAD information prior to log generation.
